@@ -3,3 +3,5 @@ A browser recreation of an Atari ST demo by Infinite Dimensions, cut on the beat
 Font: Press Start 2P (SIL OFL).
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
